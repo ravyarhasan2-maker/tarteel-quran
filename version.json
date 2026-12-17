@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8.1",
+  "versionCode": 11,
+  "versionName": "1.8.2",
   "notes": {
-    "ckb": "لۆگۆی نوێی تەرتیلی قورئان: قورئان لەسەر ڕەحلە لەگەڵ شەپۆلی دەنگ.",
-    "ar": "شعار جديد لترتيل القرآن: مصحف على حامله مع موجة صوت.",
-    "en": "A new Tarteel Quran logo: the Quran on its stand with a sound wave."
+    "ckb": "خوێندنەوە و لەبەرکردن باشتر کران: وەستان و هەناسەدان ئیتر دەنگی هەڵە نادەن، و هەڵەی ڕاستەقینە و ئایەتی جێهێڵراو وردتر دەدۆزرێنەوە.",
+    "ar": "تحسين التلاوة والحفظ: التوقف والتنفس لا يُحسبان خطأً بعد الآن، وكشف أدق للأخطاء الحقيقية والآيات المتروكة.",
+    "en": "Better reciting and memorizing: pauses and breaths no longer sound as mistakes, and real mistakes and skipped ayahs are found more accurately."
   }
 }

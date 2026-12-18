@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.8.2",
+  "versionCode": 12,
+  "versionName": "1.9",
   "notes": {
-    "ckb": "خوێندنەوە و لەبەرکردن باشتر کران: وەستان و هەناسەدان ئیتر دەنگی هەڵە نادەن، و هەڵەی ڕاستەقینە و ئایەتی جێهێڵراو وردتر دەدۆزرێنەوە.",
-    "ar": "تحسين التلاوة والحفظ: التوقف والتنفس لا يُحسبان خطأً بعد الآن، وكشف أدق للأخطاء الحقيقية والآيات المتروكة.",
-    "en": "Better reciting and memorizing: pauses and breaths no longer sound as mistakes, and real mistakes and skipped ayahs are found more accurately."
+    "ckb": "موسحەفی مەدینە وەک چاپەکە و بە تەجویدی ڕەنگاوڕەنگ، فۆنتی نەرمتر، چالێنج و خەتمە لەگەڵ نیشانە، کاتژمێری خەو و تێبینی لەسەر ئایەت.",
+    "ar": "مصحف المدينة كما في المطبوع وبألوان التجويد، وخطوط أنعم، وتحديات وختمات مع أوسمة، ومؤقت للنوم وملاحظات على الآيات.",
+    "en": "The Madinah mushaf as printed and with tajweed colours, softer fonts, challenges and khatmah with badges, a sleep timer and notes on ayahs."
   }
 }

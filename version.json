@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.9",
+  "versionCode": 14,
+  "versionName": "2.0",
   "notes": {
-    "ckb": "موسحەفی مەدینە وەک چاپەکە و بە تەجویدی ڕەنگاوڕەنگ، فۆنتی نەرمتر، چالێنج و خەتمە لەگەڵ نیشانە، کاتژمێری خەو و تێبینی لەسەر ئایەت.",
-    "ar": "مصحف المدينة كما في المطبوع وبألوان التجويد، وخطوط أنعم، وتحديات وختمات مع أوسمة، ومؤقت للنوم وملاحظات على الآيات.",
-    "en": "The Madinah mushaf as printed and with tajweed colours, softer fonts, challenges and khatmah with badges, a sleep timer and notes on ayahs."
+    "ckb": "گوێگرتن لە قورئان لەگەڵ شاشەی کوژاوە، ناردنی ئایەت وەک وێنە، پێنج تەفسیر، ویجێتی ئایەتی ڕۆژ، و چاککردنی کێشەی دابەزاندنی دەنگی عەرەبی.",
+    "ar": "الاستماع للتلاوة والشاشة مطفأة، ومشاركة الآية كصورة، وخمسة تفاسير، وأداة آية اليوم، وإصلاح مشكلة تنزيل حزمة الكلام العربية.",
+    "en": "Listen with the screen off, share an ayah as a picture, five tafsirs, an Ayah of the day widget, and a fix for the Arabic speech pack download."
   }
 }

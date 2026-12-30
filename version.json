@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "2.0",
+  "versionCode": 15,
+  "versionName": "2.1",
   "notes": {
-    "ckb": "گوێگرتن لە قورئان لەگەڵ شاشەی کوژاوە، ناردنی ئایەت وەک وێنە، پێنج تەفسیر، ویجێتی ئایەتی ڕۆژ، و چاککردنی کێشەی دابەزاندنی دەنگی عەرەبی.",
-    "ar": "الاستماع للتلاوة والشاشة مطفأة، ومشاركة الآية كصورة، وخمسة تفاسير، وأداة آية اليوم، وإصلاح مشكلة تنزيل حزمة الكلام العربية.",
-    "en": "Listen with the screen off, share an ayah as a picture, five tafsirs, an Ayah of the day widget, and a fix for the Arabic speech pack download."
+    "ckb": "خولانەوەی خۆکار بۆ خوێندنەوە، شاشە داگیرساو بهێڵەرەوە لە کاتی خوێندن، ئامارەی پەڕە خوێندراوەکان لە هەفتەیەک و پێشکەوتن بەرەو تەواوکردنی ٦٠٤ پەڕە، و سڵاوی «السلام عليكم».",
+    "ar": "تمرير تلقائي أثناء القراءة، وإبقاء الشاشة مضاءة، وإحصائية الصفحات المقروءة أسبوعيًا مع التقدم نحو 604 صفحة، وتحية «السلام عليكم».",
+    "en": "Auto-scroll while reading, keep the screen on, weekly pages-read chart with progress through the 604 pages, and the greeting «السلام عليكم»."
   }
 }

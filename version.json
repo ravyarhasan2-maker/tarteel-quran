@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "2.1",
+  "versionCode": 16,
+  "versionName": "2.2",
   "notes": {
-    "ckb": "خولانەوەی خۆکار بۆ خوێندنەوە، شاشە داگیرساو بهێڵەرەوە لە کاتی خوێندن، ئامارەی پەڕە خوێندراوەکان لە هەفتەیەک و پێشکەوتن بەرەو تەواوکردنی ٦٠٤ پەڕە، و سڵاوی «السلام عليكم».",
-    "ar": "تمرير تلقائي أثناء القراءة، وإبقاء الشاشة مضاءة، وإحصائية الصفحات المقروءة أسبوعيًا مع التقدم نحو 604 صفحة، وتحية «السلام عليكم».",
-    "en": "Auto-scroll while reading, keep the screen on, weekly pages-read chart with progress through the 604 pages, and the greeting «السلام عليكم»."
+    "ckb": "ئامارێکی نەناسراو بۆ باشترکردنی ئەپەکە (هیچ زانیاری کەسی نییە) و باشترکردنی جێگیری.",
+    "ar": "إحصاء مجهول للاستخدام لتحسين التطبيق (بدون أي بيانات شخصية) وتحسينات في الاستقرار.",
+    "en": "Anonymous usage counts to help improve the app (no personal data) and stability improvements."
   }
 }
